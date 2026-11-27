@@ -1,5 +1,7 @@
 # Reviewing-Unallocated-Space-Extracting-Data-with-Tools-Digital-Investigation-Processes
 ## AIM:
+## NAME: Mangari Deeraj
+## REG NO: 212223100031
 To review unallocated space in a disk image, extract data using forensic tools, and understand the digital investigation process.
 ## REQUIREMENTS
 - Autopsy or FTK Imager
@@ -43,6 +45,17 @@ flowchart TD
 
 ## OUTPUT:
 Unallocated Space Analysis and Extracted Data Report
+
+<img width="669" height="389" alt="image" src="https://github.com/user-attachments/assets/19fc3f04-2351-4836-98a3-e112f507d8b2" />
+<img width="1707" height="908" alt="image" src="https://github.com/user-attachments/assets/0c38beaa-5b1f-4610-9eb7-e7b69839c111" />
+<img width="1004" height="600" alt="image" src="https://github.com/user-attachments/assets/146dd568-565a-4e82-ad88-ec5402ca09fd" />
+<img width="1072" height="683" alt="image" src="https://github.com/user-attachments/assets/4333698f-632e-46ea-a1fa-c42d4fa3aac9" />
+<img width="1078" height="676" alt="image" src="https://github.com/user-attachments/assets/bd9f98e4-14d8-4700-9197-13336cbef641" />
+<img width="1696" height="862" alt="image" src="https://github.com/user-attachments/assets/06cb77dd-8980-498a-95af-87cea645870e" />
+<img width="1707" height="910" alt="image" src="https://github.com/user-attachments/assets/52e446ee-34df-4580-9907-cf2e91089fa1" />
+<img width="1726" height="892" alt="image" src="https://github.com/user-attachments/assets/e9d8d81a-eb1d-4a76-946d-d6475a245996" />
+<img width="1477" height="886" alt="image" src="https://github.com/user-attachments/assets/5bc1274a-125c-42bd-97d7-9decb7050085" />
+
 
 ## RESULT:
 The unallocated space was successfully analyzed, data was extracted, and the digital investigation process was followed effectively.
